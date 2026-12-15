@@ -2,41 +2,43 @@
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yushra H. Hajan - My Personal Website</title> 
+<title>Yushra H. Hajan - My Personal Website</title>
 <style>
 *{box-sizing:border-box}
-body{font-family:Georgia,serif;margin:0;background:#faf3e7;color:#0f2a4a}
-header{background:#0a2540;color:#e8c96a;text-align:center;padding:35px 15px}
+body{font-family:Georgia,serif;margin:0;background:#faf3e7;color:#0f2a4a;overflow-x:hidden}
+header{background:#0a2540;color:#e8c96a;text-align:center;padding:35px 15px;position:relative;overflow:hidden}
 header h1{font-size:32px;margin:0;color:#e8c96a}
-header p{color:white;margin:8px 0}
+header p{color:white;margin:8px 0;font-size:19px}
 header .sub{color:white;letter-spacing:1px;font-size:14px}
-nav{background:white;text-align:center;padding:12px;position:sticky;top:0}
+nav{background:white;text-align:center;padding:12px;position:sticky;top:0;z-index:10}
 nav a{color:#0f2a4a;text-decoration:none;font-weight:bold;margin:0 8px;font-size:17px}
-.profile{width:140px;height:140px;object-fit:cover;border-radius:50%;border:4px solid #c9a227;margin:10px auto;display:block}
 .box{background:white;margin:15px;padding:22px;border-radius:18px}
 .box2{background:#fffbe6;margin:15px;padding:22px;border-radius:18px;border:1px solid #f0e3a0;text-align:center}
 h2{margin:0 0 10px;font-size:26px}
 .item{background:#faf3e7;border-left:5px solid #c9a227;padding:12px;margin:10px 0;font-size:18px}
-.item b{color:#0f2a4a}
 .center{text-align:center}
 button{background:#0f2a4a;color:#e8c96a;border:0;padding:12px 22px;border-radius:25px;font-size:16px;font-weight:bold;margin:5px}
 .goldbtn{background:#c9a227;color:white;padding:13px 25px;border-radius:25px;border:0;font-size:18px;font-weight:bold}
 input,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:12px;margin:8px 0;font-family:Georgia;font-size:16px}
 footer{background:#0a2540;color:#e8c96a;text-align:center;padding:25px;font-size:17px}
-.bottle{font-size:70px;cursor:pointer}
-.profile{ animation: float 3s infinite; }
-@keyframes float{ 0%{transform: translateY(0);} 50%{transform: translateY(-15px);} 100%{transform: translateY(0);} }.butterfly{ position: fixed; top: 20%; left: -50px; font-size: 40px; animation: fly 8s linear infinite; z-index: 999; } @keyframes fly{ 0%{ left: -50px; top: 20%; } 50%{ top: 60%; } 100%{ left: 110%; top: 30%; } }
-.gold-light{ position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle, rgba(255,215,0,0.25) 0%, transparent 60%); pointer-events: none; z-index: 998; }
-.spark{ position: fixed; top: -20px; left: 10%; font-size: 25px; animation: fall 4s linear infinite; z-index: 999; }
-.s2{ left: 30%; animation-delay: 1s; }
-.s3{ left: 50%; animation-delay: 2s; }
-@keyframes fall{ to{ top: 110%; } }/style>
+.bottle{font-size:70px;cursor:pointer;animation:bounce 1.5s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.butterfly{position:absolute;font-size:32px;animation:fly 6s ease-in-out infinite;z-index:1}
+.b1{top:10px;left:10%;animation-delay:0s}
+.b2{top:60px;right:10%;animation-delay:1s}
+.b3{top:100px;left:45%;animation-delay:2s}
+@keyframes fly{0%,100%{transform:translateY(0) rotate(-10deg)}50%{transform:translateY(-20px) rotate(10deg)}}
+.moving-bg{animation:bgmove 8s ease-in-out infinite}
+@keyframes bgmove{0%,100%{background:#faf3e7}50%{background:#fff6d6}}
+</style>
 </head>
-<body>
+<body class="moving-bg">
 <header>
-<img class="profile" src="IMG_20261030_161512_722.jpg">
+<div class="butterfly b1">🦋</div>
+<div class="butterfly b2">🦋</div>
+<div class="butterfly b3">✦</div>
 <div style="font-size:30px">✦ YUSHRA H. HAJAN ✦</div>
-<p style="font-size:19px">Welcome to My Personal Website</p>
+<p>Welcome to My Personal Website</p>
 <div class="sub">ELEGANCE • KNOWLEDGE • CREATIVITY</div>
 </header>
 <nav>
@@ -47,7 +49,7 @@ footer{background:#0a2540;color:#e8c96a;text-align:center;padding:25px;font-size
 <a href="#contact">Contact</a>
 </nav>
 <div class="box2">
-<h2>Hello! Welcome to My Personal Website</h2>
+<h2>Hello! Welcome to My Personal Website 🦋</h2>
 <p style="font-size:18px">Welcome to my personal website! This website shows my student information, my learning experiences, and my ECOBIN project. Thank you for visiting!</p>
 </div>
 <div class="box" id="info">
@@ -68,8 +70,7 @@ footer{background:#0a2540;color:#e8c96a;text-align:center;padding:25px;font-size
 <div class="box" id="about">
 <h2>About Me</h2>
 <div class="center">
-<div style="font-size:30px">✦</div>
-
+<div style="font-size:30px">✦ 🦋 ✦</div>
 <h2 style="margin:5px 0 0">Yushra H. Hajan</h2>
 <b style="font-size:18px">BSIT - Section IT J<br>Mindanao State University</b>
 <p style="font-size:18px">Hello! I am Yushra H. Hajan, a student of Mindanao State University, Section IT J. I enjoy learning new things.</p>
@@ -104,7 +105,7 @@ footer{background:#0a2540;color:#e8c96a;text-align:center;padding:25px;font-size
 <footer>
 © 2026 Yushra H. Hajan<br>
 Mindanao State University | IT J<br>
-Made with Elegance and Creativity ✦
+Made with Elegance and Creativity ✦ 🦋
 </footer>
 <script>
 let c=0;
@@ -112,10 +113,5 @@ function addBottle(){c++;document.getElementById('count').innerHTML='Bottles: '+
 function resetBottle(){c=0;document.getElementById('count').innerHTML='Bottles: 0<br>Start recycling now!';}
 function sendMsg(){let n=document.getElementById('n').value;alert('Thank you '+n+'! Your message was sent 💖');}
 </script>
-<div class="butterfly">🦋</div>
-<div class="gold-light"></div>
-<div class="spark">✨</div>
-<div class="spark s2">⭐</div>
-<div class="spark s3">✨</div></body>
+</body>
 </html>
-
