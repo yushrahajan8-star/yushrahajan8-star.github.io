@@ -26,7 +26,11 @@ footer{background:#0a2540;color:#e8c96a;text-align:center;padding:25px;font-size
 .bottle{font-size:70px;cursor:pointer}
 .profile{ animation: float 3s infinite; }
 @keyframes float{ 0%{transform: translateY(0);} 50%{transform: translateY(-15px);} 100%{transform: translateY(0);} }.butterfly{ position: fixed; top: 20%; left: -50px; font-size: 40px; animation: fly 8s linear infinite; z-index: 999; } @keyframes fly{ 0%{ left: -50px; top: 20%; } 50%{ top: 60%; } 100%{ left: 110%; top: 30%; } }
-</style>
+.gold-light{ position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle, rgba(255,215,0,0.25) 0%, transparent 60%); pointer-events: none; z-index: 998; }
+.spark{ position: fixed; top: -20px; left: 10%; font-size: 25px; animation: fall 4s linear infinite; z-index: 999; }
+.s2{ left: 30%; animation-delay: 1s; }
+.s3{ left: 50%; animation-delay: 2s; }
+@keyframes fall{ to{ top: 110%; } }/style>
 </head>
 <body>
 <header>
@@ -108,5 +112,10 @@ function addBottle(){c++;document.getElementById('count').innerHTML='Bottles: '+
 function resetBottle(){c=0;document.getElementById('count').innerHTML='Bottles: 0<br>Start recycling now!';}
 function sendMsg(){let n=document.getElementById('n').value;alert('Thank you '+n+'! Your message was sent 💖');}
 </script>
-<div class="butterfly">🦋</div></body>
+<div class="butterfly">🦋</div>
+<div class="gold-light"></div>
+<div class="spark">✨</div>
+<div class="spark s2">⭐</div>
+<div class="spark s3">✨</div></body>
 </html>
+
